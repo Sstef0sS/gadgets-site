@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Προτεινόμενα Gadgets</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #007BFF;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    header h1 { margin: 0; font-size: 2em; }
+    header p { margin: 5px 0 0; }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: scale(1.03); }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .card h2 { font-size: 1.3em; margin-bottom: 10px; }
+    .card p { font-size: 0.95em; color: #555; }
+    a.button {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #007BFF;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    a.button:hover { background: #0056b3; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #ddd;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Τα αγαπημένα μου Gadgets 📱</h1>
+    <p>Δες προϊόντα που χρησιμοποιώ και προτείνω!</p>
+  </header>
+
+  <div class="container">
+    <!-- Προϊόν 1 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Προϊόν 1">
+      <h2>Ασύρματα Ακουστικά</h2>
+      <p>Ποιότητα ήχου και άνεση σε κάθε μετακίνηση.</p>
+      <a href="https://affiliate-link.com/product1" class="button">Δες το εδώ</a>
+    </div>
+
+    <!-- Προϊόν 2 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Προϊόν 2">
+      <h2>Smartwatch</h2>
+      <p>Παρακολούθηση υγείας και ειδοποιήσεις στον καρπό σου.</p>
+      <a href="https://affiliate-link.com/product2" class="button">Δες το εδώ</a>
+    </div>
+
+    <!-- Προϊόν 3 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400x250" alt="Προϊόν 3">
+      <h2>Φορητός Φορτιστής</h2>
+      <p>Φόρτισε το κινητό σου οπουδήποτε, χωρίς άγχος.</p>
+      <a href="https://affiliate-link.com/product3" class="button">Δες το εδώ</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Προτεινόμενα Gadgets – Περιέχει affiliate links</p>
+  </footer>
+</body>
+</html>
